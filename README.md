@@ -78,7 +78,7 @@ Parts of this project were produced with AI assistance (Claude, by Anthropic):
   added `.gitignore`, and updated this README.
 - Claude downloaded the CHIRPS rainfall for the four districts from ClimateSERV and
   built `data/chirps_monthly.csv` (method in `data/README.md`).
-- Claude wrote the district selector (Feature 1) and the rainfall loading with
-  error handling (Feature 2) in `app.py`.
+- Claude wrote the district selector (Feature 1), the rainfall loading with
+  error handling (Feature 2) and the monthly rainfall chart (Feature 3) in `app.py`.
 - Claude also wrote a separate livestock-water study example, kept outside this
   repository, which I used to learn the OOP techniques applied here.

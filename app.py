@@ -36,3 +36,7 @@ except AgroClimateError as err:
     st.stop()
 
 st.write(f"Loaded {len(rainfall)} months of rainfall")
+
+st.subheader("Average monthly rainfall (mm)")
+monthly = rainfall.groupby("month")["rainfall_mm"].mean()
+st.bar_chart(monthly)

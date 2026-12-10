@@ -3,9 +3,15 @@
 Run with:  streamlit run app.py
 """
 
+from pathlib import Path
+
 import streamlit as st
 
+from src.data_sources import CSVSource
+from src.exceptions import AgroClimateError
 from src.models import Location
+
+DATA_FILE = Path(__file__).parent / "data" / "chirps_monthly.csv"
 
 DISTRICTS = {
     "Gulu": (2.78, 32.30),
@@ -22,3 +28,11 @@ latitude, longitude = DISTRICTS[district]
 location = Location(district, latitude, longitude)
 
 st.write(location)
+
+try:
+    rainfall = CSVSource(DATA_FILE).fetch_rainfall(location)
+except AgroClimateError as err:
+    st.error(f"Could not load the rainfall: {err}")
+    st.stop()
+
+st.write(f"Loaded {len(rainfall)} months of rainfall")

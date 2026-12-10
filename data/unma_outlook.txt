@@ -1,0 +1,9 @@
+# Seasonal rainfall outlook for September-December (SOND) 2026,
+# issued by the Ministry of Water and Environment / UNMA at the end of August 2026.
+# Replace this file each season with the latest outlook. Allowed values:
+# above normal, normal, below normal. See data/README.md for the sources.
+season: Sep-Dec 2026
+Gulu: above normal
+Lira: above normal
+Mbale: above normal
+Masaka: above normal

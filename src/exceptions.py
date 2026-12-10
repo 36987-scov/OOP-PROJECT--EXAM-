@@ -17,3 +17,15 @@ class InvalidLocationError(AgroClimateError):
 
 class DataSourceError(AgroClimateError):
     """Raised when rainfall data cannot be loaded or is malformed."""
+
+
+class InvalidCropError(AgroClimateError):
+    """Raised when a crop is defined with impossible values."""
+
+
+class OutlookError(AgroClimateError):
+    """Raised when the UNMA outlook file is missing or malformed."""
+
+
+class AnalysisError(AgroClimateError):
+    """Raised when the rainfall cannot be analysed (e.g. too little data)."""

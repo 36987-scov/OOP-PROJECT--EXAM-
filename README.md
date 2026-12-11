@@ -119,16 +119,4 @@ I wrote the project structure and the first version of `Location`, `DataSource`,
 Parts of this project were produced with AI assistance (Claude, by Anthropic):
 
 - Claude reviewed the code, fixed input validation in `Location` and `CSVSource`,
-  corrected the latitude test, added the tests in `tests/test_data_sources.py`,
-  added `.gitignore`, and updated this README.
-- Claude downloaded the CHIRPS rainfall for the four districts from ClimateSERV and
-  built `data/chirps_monthly.csv` (method in `data/README.md`).
-- Claude wrote the district selector (Feature 1), the rainfall loading with
-  error handling (Feature 2) and the monthly rainfall chart (Feature 3) in `app.py`.
-- After the exam submission, Claude completed the project as a learning reference:
-  the `Crop` classes (`Maize`, `Beans`, `Sorghum`), every class in `src/analysis.py`,
-  `data/unma_outlook.txt` (from published reports of the outlook), the remaining
-  dashboard sections and the tests in `tests/test_analysis.py` and
-  `tests/test_models.py`.
-- Claude also wrote a separate livestock-water study example, kept outside this
-  repository, which I used to learn the OOP techniques applied here.
+  corrected the latitude test, 
